@@ -14,10 +14,10 @@ I build local-first tools for heavy AI coding workflows and native macOS utiliti
 - **[agent-session-control](https://github.com/x0c/agent-session-control)** — Python library + JSON CLI + ACP adapter to launch and track local coding-agent sessions, delegating history observation to SessKit · *Python*
 
 #### 🍎 Native macOS Utilities (Menu Bar & Desktop)
-- **[MacResourceMonitor](https://github.com/x0c/MacResourceMonitor)** — menu-bar CPU monitor: see what is eating CPU, then end it
-- **[HandySwitch](https://github.com/x0c/HandySwitch)** — tiny menu-bar toggles (dark mode, prevent sleep, scroll direction)
+- **[NeatMonitor](https://github.com/NeatMacApps/NeatMonitor)** — menu-bar CPU monitor: see what is eating CPU, then end it
+- **[NeatSwitch](https://github.com/NeatMacApps/NeatSwitch)** — tiny menu-bar toggles (dark mode, prevent sleep, scroll direction)
 - **[NeatWebApp](https://github.com/NeatMacApps/NeatWebApp)** — turn websites into focused macOS apps with a notch launcher, edge-tucking activity Dock, and per-site element hiding
-- **[Mirror](https://github.com/x0c/Mirror)** · **[OpenInput](https://github.com/x0c/OpenInput)** · **[NeatEditor & NeatPaste](https://github.com/NeatMacApps)**
+- **[NeatMirror](https://github.com/NeatMacApps/NeatMirror)** · **[NeatInput](https://github.com/NeatMacApps/NeatInput)** · **[NeatOCR](https://github.com/NeatMacApps/NeatOCR)** · **[All NeatMacApps](https://github.com/NeatMacApps)**
 
 #### 📊 Coding Week
 <!-- agentflex-start -->
