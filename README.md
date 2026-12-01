@@ -3,7 +3,7 @@
 I build local-first tools for heavy AI coding workflows and native macOS utilities — mostly things I needed myself first as a daily token burner.
 
 #### 🚀 Flagship — AI Coding Workflow Suite
-- **[corral](https://github.com/corral-dev/corral)** — run Claude Code, Codex, OpenCode, Cursor, and Pi side by side in a terminal session manager, hand off context for reviews, and continue from native **[iPhone & Mac clients](https://github.com/corral-dev/corral-apple)** · *Python / Swift / Go*
+- **[corral](https://github.com/corral-dev/corral-tui)** — run Claude Code, Codex, OpenCode, Cursor, Pi, and Antigravity side by side in a terminal session manager, hand off context for reviews, and continue from native **[iPhone & Mac clients](https://github.com/corral-dev/corral-apple)** · *Python / Swift / Go*
 - **[subswap](https://github.com/x0c/subswap)** — check live quota and switch Claude Code, Codex, Kimi Code, Cursor, OpenCode, and Command Code accounts without signing in again · *Rust*
 - **[agentsync](https://github.com/x0c/agentsync)** — one local source of truth for `AGENTS.md`, `CLAUDE.md`, skills, and MCP configs across 20+ tools · *Go*
 
