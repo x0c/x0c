@@ -10,8 +10,8 @@ I build local-first tools for heavy AI coding workflows and native macOS utiliti
 #### 🛠️ Agent Skills & Libraries
 - **[agent-doc-skills](https://github.com/x0c/agent-doc-skills)** — navigable project knowledge base skills (`doc-init`, `doc-update`, `doc-compact`) so coding agents don't rediscover your repo every session
 - **[image-skills](https://github.com/x0c/image-skills)** & **[agent-friendly-cli-skill](https://github.com/x0c/agent-friendly-cli-skill)** — specialized Agent Skills for asset processing and non-interactive CLI design
-- **[sesskit](https://github.com/x0c/sesskit)** — Python library and JSON CLI to parse and export local Claude Code, Codex CLI, and Cursor session transcripts · *Python*
-- **[agent-session-control](https://github.com/x0c/agent-session-control)** — Python library + JSON CLI + ACP adapter to launch and track local coding-agent sessions, delegating history observation to SessKit · *Python*
+- **[seshkit](https://github.com/x0c/seshkit)** — Python library and JSON CLI to parse and export local Claude Code, Codex CLI, and Cursor session transcripts · *Python*
+- **[seshctl](https://github.com/x0c/seshctl)** — Python library + JSON CLI + ACP adapter to launch and track local coding-agent sessions, delegating history observation to SeshKit · *Python*
 
 #### 🍎 Native macOS Utilities (Menu Bar & Desktop)
 - **[MacResourceMonitor](https://github.com/x0c/MacResourceMonitor)** — menu-bar CPU monitor: see what is eating CPU, then end it
@@ -22,6 +22,6 @@ I build local-first tools for heavy AI coding workflows and native macOS utiliti
 #### 📊 Coding Week
 <!-- agentflex-start -->
 ![coding-agent week](./assets/agentflex-week.png)
-*Week of 2026-12-01 · 160 sessions · 3.53B tokens · peak 7 parallel (11-25 16:21) — auto-updated weekly by [agentflex](https://github.com/corral-dev/agentflex).*
+*Week of 2026-12-07 · 107 sessions · 3.94B tokens · peak 9 parallel (12-01 14:28) — auto-updated weekly by [agentflex](https://github.com/corral-dev/agentflex).*
 <!-- agentflex-end -->
 *If something here saves you time or tokens, star the repos so you can find them again later.*
