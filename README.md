@@ -8,7 +8,7 @@ I build local-first tools for heavy AI coding workflows and native macOS utiliti
 - **[agentsync](https://github.com/x0c/agentsync)** — one local source of truth for `AGENTS.md`, `CLAUDE.md`, skills, and MCP configs across 20+ tools · *Go*
 
 #### 🛠️ Agent Skills & Libraries
-- **[agent-doc-skills](https://github.com/x0c/agent-doc-skills)** — navigable project knowledge base skills (`doc-init`, `doc-update`, `doc-compact`) so coding agents don't rediscover your repo every session
+- **[repomem](https://github.com/x0c/repomem)** — navigable project memory toolkit (`repomem-xray`, `repomem-sync`, `repomem-compact`) so coding agents don't rediscover your repo every session
 - **[image-skills](https://github.com/x0c/image-skills)** & **[agent-friendly-cli-skill](https://github.com/x0c/agent-friendly-cli-skill)** — specialized Agent Skills for asset processing and non-interactive CLI design
 - **[seshkit](https://github.com/x0c/seshkit)** — Rust library and JSON CLI to parse, index, and export local Claude Code, Codex CLI, OpenCode, Cursor, Pi, and Antigravity session transcripts · *Rust*
 - **[seshctl](https://github.com/x0c/seshctl)** — Rust library + JSON CLI + ACP adapter to launch and track local coding-agent sessions, delegating history observation to SeshKit · *Rust*
