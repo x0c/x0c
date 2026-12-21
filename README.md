@@ -22,6 +22,6 @@ I build local-first tools for heavy AI coding workflows and native macOS utiliti
 #### 📊 Coding Week
 <!-- agentflex-start -->
 ![coding-agent week](./assets/agentflex-week.png)
-*Week of 2026-12-20 · 99 sessions · 1.84B tokens · peak 9 parallel (12-14 16:20) — auto-updated weekly by [agentflex](https://github.com/corral-dev/agentflex).*
+*Week of 2026-12-21 · 75 sessions · 1.18B tokens · peak 6 parallel (12-15 11:16) — auto-updated weekly by [agentflex](https://github.com/corral-dev/agentflex).*
 <!-- agentflex-end -->
 *If something here saves you time or tokens, star the repos so you can find them again later.*
