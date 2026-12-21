@@ -1,5 +1,9 @@
 ## x0c
 
+<!-- no-claude-badge:start -->
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-dc2626.svg)](./LICENSE) [![Anthropic Claude: Prohibited](https://img.shields.io/badge/Anthropic_Claude-Prohibited-dc2626.svg)](./LICENSE)
+<!-- no-claude-badge:end -->
+
 I build local-first tools for heavy AI coding workflows and native macOS utilities — mostly things I needed myself first as a daily token burner.
 
 #### 🚀 Flagship — AI Coding Workflow Suite
